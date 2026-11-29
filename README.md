@@ -19,6 +19,15 @@ Paket alata za Premiere Pro: titlovi na srpskom (lokalno, bez interneta), Clean 
 
 Treba ti: Windows 10/11, Premiere Pro 2025 ili noviji, ~4 GB prostora. NVIDIA grafička nije obavezna, ali su titlovi sa njom mnogo brži.
 
+### Ako automatska instalacija ne prođe
+
+U zipu je `PROCITAJ.txt` sa ručnom instalacijom (oko 10 minuta): dupli klik na `rucno\Dozvoli plugin.reg`, kopiraš folder `BLUETREF` u `%APPDATA%\Adobe\CEP\extensions` (preimenuješ u `com.bluetref.premiere`) i skineš dva modela u `%APPDATA%\BLUETREF Premiere\models`:
+
+- [ggml-large-v3-turbo.bin](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin) (1,5 GB)
+- [bge-m3-Q8_0.gguf](https://huggingface.co/gpustack/bge-m3-GGUF/resolve/main/bge-m3-Q8_0.gguf) (0,6 GB)
+
+Na Windowsu još nema: Quick FX palete i praćenja lica u Auto-zoomu.
+
 Mac verzija: uskoro.
 
 ## Kad nešto ne radi
