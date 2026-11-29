@@ -15,7 +15,17 @@ Treba ti: Windows 10/11, Premiere Pro 2025 ili noviji, ~4 GB prostora. NVIDIA gr
 
 Deinstalacija: Windows Settings → Apps → *BLUETREF for Premiere Pro* → Uninstall.
 
-Mac verzija: uskoro. Na Windowsu još nema Quick FX palete i praćenja lica u Auto-zoomu.
+Na Windowsu još nema Quick FX palete i praćenja lica u Auto-zoomu.
+
+## Instalacija (Mac) – 3 koraka
+
+1. **[Skini BLUETREF-…-mac.pkg (Releases → najnovija verzija)](../../releases/latest)**.
+2. Zatvori Premiere Pro. Prvi put: **desni klik na pkg → Open → Open** (beta još nije potpisana kod Apple-a; ako i dalje ne da: System Settings → Privacy & Security → **Open Anyway**). Zatim **Continue → Install** (lozinka ne treba).
+3. Premiere Pro → **Window → Extensions (Legacy) → BLUETREF**. Prvi put klikni **„Skini sada”** u panelu (modeli za govor, ~2 GB, jednom).
+
+Treba ti: Mac sa Apple čipom (M1 ili noviji), Premiere Pro 2025 ili noviji, ~4 GB prostora. Homebrew i ffmpeg ne trebaju. Quick FX paleta: **⌃ Space** na timeline-u.
+
+Deinstalacija (Mac): obriši folder `~/Library/Application Support/Adobe/CEP/extensions/com.bluetref.premiere`.
 
 ### Rezerva: ručna instalacija
 
@@ -23,6 +33,6 @@ Ako instaler ne prođe (npr. antivirus), u istom Release-u je i `BLUETREF-…-wi
 
 ## Kad nešto ne radi
 
-Pošalji screenshot i fajl `%APPDATA%\BLUETREF Premiere\logs\bluetref.log`.
+Pošalji screenshot i log: Windows `%APPDATA%\BLUETREF Premiere\logs\bluetref.log`, Mac `~/Library/Application Support/BLUETREF Premiere/logs/bluetref.log`.
 
 © BLUETREF. Sva prava zadržana. Beta služi samo za testiranje.
